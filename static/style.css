@@ -1,0 +1,357 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2DFCA;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 850px;
+    width: 100%;
+    margin: auto;
+    background: #F2DFCA;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(80, 45, 35, 0.12);
+}
+
+/* Header */
+
+.header {
+    background: #713F32;
+    color: white;
+    padding: 25px 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.logo {
+    font-size: 28px;
+    color: #f00606;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #F2DFCA;
+    font-size: 15px;
+}
+
+/* Form Section */
+
+.form-box {
+    padding: 25px 20px;
+    background: #F2DFCA;
+}
+
+.form-box h2 {
+    color: #713F32;
+    margin-bottom: 10px;
+}
+
+.form-box > p {
+    color: #785D50;
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.input-group label {
+    color: #713F32;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #D9C5B3;
+    border-radius: 8px;
+    background: #FFFAF2;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #A6533D;
+    box-shadow: 0 0 4px rgba(166, 83, 61, 0.3);
+}
+
+/* Buttons */
+
+button {
+    grid-column: span 2;
+    width: 100%;
+    padding: 14px;
+    background: #A6533D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #713F32;
+}
+
+.reset-btn {
+    padding: 12px;
+    margin-top: 0;
+    background: #e8eee7;
+    color: #315b43;
+    border: 1px solid #315b43;
+}
+
+.reset-btn:hover {
+    background: #315b43;
+    color: white;
+}
+
+/* Prediction Result */
+
+.result-box {
+    margin-top: 25px;
+    padding: 22px;
+    border-left: 6px solid #D99A6C;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(113, 63, 50, 0.20);
+}
+
+.result-box h3 {
+    margin-bottom: 14px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.result-box p {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.result-box.danger {
+    background: #F2DFCA;
+    border-left-color: #713F32;
+    color: #713F32;
+}
+
+.result-box.danger h3 {
+    color: #713F32;
+}
+
+.result-box.success {
+    background: #F2DFCA;
+    border-left-color: #713F32;
+    color: #713F32;
+}
+
+.result-box.success h3 {
+    color: #713F32;
+}
+
+/* Probability Section */
+
+.probability-box {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f4f7ef;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.probability-box h4 {
+    color: #315b43;
+    margin-bottom: 12px;
+}
+
+.probability-box h2 {
+    color: #245c3b;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #dce6d9;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #397b50;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+/* Disclaimer */
+
+.disclaimer {
+    margin: 20px;
+    padding: 15px;
+    background: #fff4df;
+    border-left: 4px solid #c58b35;
+    border-radius: 8px;
+    color: #533f1f;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.disclaimer p {
+    margin: 0;
+}
+
+/* Footer */
+
+.footer-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        border-radius: 12px;
+    }
+
+    .header {
+        padding: 22px 16px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .form-box {
+        padding: 22px 16px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    button {
+        grid-column: span 1;
+    }
+
+    .disclaimer {
+        margin: 15px;
+    }
+
+    .result-box {
+        padding: 18px 12px;
+    }
+
+    .probability-box h2 {
+        font-size: 26px;
+    }
+}
+
+/* About Our AI Model */
+
+.about-section {
+    margin: 20px;
+    padding: 22px;
+    background: #fffaf2;
+    border: 1px solid #D9C5B3;
+    border-radius: 12px;
+}
+
+.about-section h2 {
+    color: #713F32;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.about-section > p {
+    color: #785D50;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.model-details {
+    background: #F2DFCA;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.model-details p {
+    color: #713F32;
+    margin: 9px 0;
+    font-size: 14px;
+}
+
+/* Input Guidelines */
+
+.guidelines-section {
+    margin: 20px;
+    padding: 22px;
+    background: #fffaf2;
+    border: 1px solid #D9C5B3;
+    border-radius: 12px;
+}
+
+.guidelines-section h2 {
+    color: #713F32;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.guidelines-section p {
+    color: #785D50;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.guidelines-section ul {
+    padding-left: 22px;
+}
+
+.guidelines-section li {
+    color: #713F32;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-size: 14px;
+}
